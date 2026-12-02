@@ -1,0 +1,13 @@
+/* Styles personnalisés complétant Bootstrap */
+body {
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.container h1 {
+    margin-bottom: 1rem;
+}
